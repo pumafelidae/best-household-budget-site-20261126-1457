@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hearth — Household Budget</title>
+<meta name="description" content="Hearth keeps one household's money in one place: income, spending, budgets, bills and savings goals, all offline in the browser.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="shell">
+  <aside class="sidebar" aria-label="Main navigation">
+    <a class="brand" href="#/">
+      <span class="brand-mark" aria-hidden="true">&#x1F525;</span>
+      <span class="brand-text"><strong>Hearth</strong><small>Household Budget</small></span>
+    </a>
+    <nav class="nav" id="nav">
+      <a href="#/" data-route="" class="nav-link"><span class="nav-ico" aria-hidden="true">&#x2302;</span> Dashboard</a>
+      <a href="#/transactions" data-route="transactions" class="nav-link"><span class="nav-ico" aria-hidden="true">&#x21C4;</span> Transactions</a>
+      <a href="#/budgets" data-route="budgets" class="nav-link"><span class="nav-ico" aria-hidden="true">&#x25A6;</span> Budgets</a>
+      <a href="#/goals" data-route="goals" class="nav-link"><span class="nav-ico" aria-hidden="true">&#x2605;</span> Savings Goals</a>
+      <a href="#/bills" data-route="bills" class="nav-link"><span class="nav-ico" aria-hidden="true">&#x1F4C5;</span> Bills &amp; Recurring</a>
+      <a href="#/reports" data-route="reports" class="nav-link"><span class="nav-ico" aria-hidden="true">&#x1F4CA;</span> Reports</a>
+    </nav>
+    <div class="household-card">
+      <div class="household-name">The Marlowe Household</div>
+      <div class="household-meta">2 adults &middot; 2 kids &middot; Portland, OR</div>
+      <div class="household-month">
+        <button id="prev-month" type="button" aria-label="Previous month">&#8249;</button>
+        <span id="current-month">November 2026</span>
+        <button id="next-month" type="button" aria-label="Next month">&#8250;</button>
+      </div>
+      <button id="reset-demo" type="button" class="quiet-btn">Reset demo data</button>
+    </div>
+    <p class="offline-note">Works fully offline. Your data never leaves this browser.</p>
+  </aside>
+  <main class="content" id="view" tabindex="-1"></main>
+</div>
+<nav class="bottom-nav" aria-label="Main navigation on small screens">
+  <a href="#/" data-route="">&#x2302;<span>Home</span></a>
+  <a href="#/transactions" data-route="transactions">&#x21C4;<span>Money</span></a>
+  <a href="#/budgets" data-route="budgets">&#x25A6;<span>Budgets</span></a>
+  <a href="#/goals" data-route="goals">&#x2605;<span>Goals</span></a>
+  <a href="#/bills" data-route="bills">&#x1F4C5;<span>Bills</span></a>
+  <a href="#/reports" data-route="reports">&#x1F4CA;<span>Reports</span></a>
+</nav>
+<script type="module" src="main.js"></script>
+</body>
+</html>
